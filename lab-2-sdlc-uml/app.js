@@ -1,8 +1,8 @@
 function add(a,b) {
     return a + b;
 }
-function sayhello(name) {
-    console.log(`Hello, ${name}!`);
+function sayHello(name) {
+    console.log("Hello, " + name + "!");
 }
 console.log(add(5,3));
-sayhello("Eyob");
+sayHello("Eyob");
